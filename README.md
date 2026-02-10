@@ -10,7 +10,7 @@ An advanced Tampermonkey script designed to automate data extraction from the Gr
 
 ## 🛠 Installation
 1. Install the [Tampermonkey](https://www.tampermonkey.net/) extension for your browser.
-2. Click [here](orloxgr/GEMI-Export-Automation-Tool/raw/main/gemi-exporter.user.js) to install the script.
+2. Click [here](https://github.com/orloxgr/GEMI-Export-Automation-Tool/raw/refs/heads/main/gemi-exporter.user.js) to install the script.
 3. Navigate to [publicity.businessportal.gr](https://publicity.businessportal.gr/).
 
 ## 📖 How to Use
